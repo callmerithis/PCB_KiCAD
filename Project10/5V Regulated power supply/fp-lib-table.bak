@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "My_logos") (type "KiCad") (uri "C:/Users/Rilthish/Desktop/PCB/Project10/My_logos.pretty") (options "") (descr ""))
+)
